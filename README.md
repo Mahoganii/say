@@ -1,2 +1,2 @@
 # say
-A tiny echo tool written in C
+## A tiny echo tool written in C
